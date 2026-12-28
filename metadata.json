@@ -1,0 +1,6 @@
+{
+  "name": "Harborline",
+  "description": "3D coastal fishing boat game. Sail a sunlit harbor, cast into active fish schools, reel in trophy catches, sell at the lighthouse dock, and upgrade your trawler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
